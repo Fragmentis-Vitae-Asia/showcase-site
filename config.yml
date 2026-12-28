@@ -8,8 +8,8 @@ menu:
     - name: Le projet
       url: /presentation/
       weight: 10
-    - name: "Crowdfunding"
-      url: /crowdfunding/
+    - name: "Rétrospective 2026"
+      url: /retrospective-2026/
       weight: 15
     - name: "Mémorial #KH50"
       url: /monument/
